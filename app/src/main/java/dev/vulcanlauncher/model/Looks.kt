@@ -556,9 +556,10 @@ val LOOKS =
             LOOK,
             "accent",
             R.string.set_accent,
-            "appliance",
-            listOf("appliance", "system", "amoled") + COLOR_VALUES,
-            listOf(R.string.accent_appliance, R.string.color_system, R.string.accent_amoled) + COLOR_NAMES,
+            "#38BDF8",
+            listOf("#38BDF8", "appliance", "system", "amoled") + COLOR_VALUES.filter { it != "#38BDF8" },
+            listOf(0, R.string.accent_appliance, R.string.color_system, R.string.accent_amoled) + COLOR_NAMES.filterIndexed { i, _ -> COLOR_VALUES[i] != "#38BDF8" },
+            shown = listOf("NDOS Blue", "Appliance", "System", "AMOLED") + COLOR_NAMES.filterIndexed { i, _ -> COLOR_VALUES[i] != "#38BDF8" }.map { "" },
         ),
         // The note only where it applies: it read as a fault on Android 12 and later.
         onOff(
