@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- "Horizon": one sun, one horizon. Both opaque paths fit the 66dp safe circle,
-     including the stroke caps, and also form the Android themed icon silhouette.
-     Optical alignment: 92% about (54,54), lifted 2dp to balance circular masks. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path android:fillColor="#E8721C" android:pathData="M30.08,58.44 A23.92,23.92 0 0 1 77.92,58.44 Z" />
-    <path android:strokeColor="#E9E7E2" android:strokeWidth="5.06" android:strokeLineCap="round"
-        android:pathData="M31.92,66.72 H76.08" />
+    <!-- ND monogram: a crisp N beside a rounded D, kept inside the adaptive-icon safe zone. -->
+    <path android:fillColor="#F8FAFC"
+        android:pathData="M22,29 H34 L55,62 V29 H67 V79 H55 L34,46 V79 H22 Z" />
+    <path android:fillColor="#38BDF8"
+        android:pathData="M72,29 H82 C96,29 98,39 98,54 C98,69 96,79 82,79 H72 Z" />
+    <path android:fillColor="#0B1221"
+        android:pathData="M82,40 H84 C89,40 90,45 90,54 C90,63 89,68 84,68 H82 Z" />
 </vector>
